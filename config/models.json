@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "volume_model_root": "models",
+  "profiles": {
+    "krea2-turbo": {
+      "description": "Krea 2 Turbo FP8 image-generation profile with Qwen3VL text encoder and Qwen Image VAE.",
+      "license": "Krea-2 community license; review the license before commercial use.",
+      "files": [
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "diffusion_models/krea2_turbo_fp8_scaled.safetensors",
+          "target": "diffusion_models"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+          "target": "text_encoders"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "vae/qwen_image_vae.safetensors",
+          "target": "vae"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_darkbrush.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_dotmatrix.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_kidsdrawing.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_neondrip.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_rainywindow.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_retroanime.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_softwatercolor.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_sunsetblur.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Krea-2",
+          "filename": "loras/krea2_vintagetarot.safetensors",
+          "target": "loras"
+        }
+      ]
+    }
+  }
+}
